@@ -1,6 +1,13 @@
-A ui component needs to implement the **Component** interface, which itself is a combination of the **ComponentAttributes** and the **ComponentLogic** interface. To make it easier there is already a **ComponentBase** struct that implements the **ComponentAttributes** interface so you only need to embed the **ComponentBase** into your component struct and implement a Update and a Draw function. 
+A ui component needs to implement the **Component** interface, which itself is a combination of the **ComponentAttributes** and the **ComponentLogic** interface. To make it easier there is already a **ComponentBase** struct that implements the **ComponentAttributes** interface so you only need to embed the **ComponentBase** into your component struct and implement a **Update** and a **Draw** function. 
 
-### Minimal Component Skeleton
+Adding a component to a console is rather simple. You just create a component of your choice and call the **AddComponent** function of the console or sub-console that you would like the component to be on.
+
+```go
+y := NewYourComponent(2, 2, 5, 5)
+yourConsole.AddComponent(y)
+```
+
+## Minimal Component Skeleton
 
 ```go
 // YourComponent that embeds ComponentBase
