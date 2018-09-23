@@ -25,7 +25,7 @@ func NewYourComponent(x, y, width, height int) *YourComponent {
 }
 
 // Update updates your component
-func (y *YourComponent) Update(con *console.Console, timeElapsed float64) bool {
+func (yc *YourComponent) Update(con *console.Console, timeElapsed float64) bool {
         // Return true if the component should keep on living.
         // Return false if the component should be deleted from the console.
         // Use yc.Close() to close it from outside.
