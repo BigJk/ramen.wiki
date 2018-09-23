@@ -34,6 +34,6 @@ func (yc *YourComponent) Update(con *console.Console, timeElapsed float64) bool 
 
 // Draw draws your component
 func (yc *YourComponent) Draw(con *console.Console, timeElapsed float64) {
-	con.Clear(yc.X, yc.Y, yc.Width, yc.Height, t.Background(consolecolor.NewHex("#000"))
+	con.Clear(yc.X, yc.Y, yc.Width, yc.Height, t.Background(consolecolor.NewHex("#000")))
 }
 ```
